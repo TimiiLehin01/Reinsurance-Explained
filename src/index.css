@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #071028;
+  --card: #071a2a;
+  --muted: #94a3b8;
+  --accent: #0ea5a4;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, var(--bg) 0%, #001528 100%);
+  color: #e6f0ff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.glow {
+  text-shadow: 0 2px 12px rgba(125, 249, 255, 0.06);
+}
+
+.btn {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.re-panel {
+  background: linear-gradient(145deg, #07121c, #0c1f2c);
+  border: 1px solid rgba(0, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 600px;
+  margin: 3rem auto;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.re-panel:hover {
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.15);
+}
+
+.re-title {
+  font-size: 1.6rem;
+  margin-bottom: 1.2rem;
+  background: linear-gradient(to right, #00ffff, #00b3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.re-input-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.re-input-area input {
+  background: #04121d;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 10px;
+  color: white;
+  padding: 0.7rem 1rem;
+  width: 60%;
+  outline: none;
+  font-size: 1rem;
+}
+
+.stake-btn {
+  background: linear-gradient(90deg, #00e0ff, #00b3ff);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.stake-btn:hover {
+  background: linear-gradient(90deg, #00b3ff, #00e0ff);
+}
+
+.stake-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.re-flow {
+  margin: 2rem 0;
+}
+
+.node {
+  stroke-width: 2;
+  stroke: #00ffff;
+}
+
+.node-usdc {
+  fill: #102e44;
+}
+
+.node-re {
+  fill: #00b3ff;
+}
+
+.node-label {
+  fill: white;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.flow-line {
+  stroke: #00e0ff;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.re-status {
+  font-size: 1rem;
+  color: #ddd;
+  margin-top: 1rem;
+}
+
+.re-status.success {
+  color: #00ffae;
+}
+
+.re-status.yield {
+  color: #ffd700;
+}
+
+@media (max-width: 500px) {
+  .re-input-area input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.6rem;
+  }
+}
